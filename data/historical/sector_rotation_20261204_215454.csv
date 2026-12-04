@@ -1,0 +1,14 @@
+Sector,Ticker,1D_Change_%,5D_Change_%,20D_Change_%,Volume_Trend_%,RS_vs_SMA20_%,Momentum_Score,Trend,Current_Price
+Biotechnology,IBB,0.65,3.55,6.88,20.35,6.06,2.77,🚀 STRONG BUY,228.32
+Consumer Staples,XLP,1.0,1.55,2.82,-9.98,1.37,1.53,📈 BUYING,92.62
+Healthcare,XLV,1.57,1.13,0.31,-0.86,0.63,1.19,📈 BUYING,185.38
+Industrials,XLI,-0.96,2.22,4.91,-7.76,2.63,1.17,📈 BUYING,170.65
+Real Estate,XLRE,1.07,1.53,0.82,-0.06,1.16,1.16,📈 BUYING,44.36
+Materials,XLB,0.75,1.45,1.23,-6.69,2.2,1.05,📈 BUYING,52.59
+Utilities,XLU,-0.54,1.95,2.97,-8.13,1.6,0.91,📈 BUYING,44.41
+Energy,XLE,0.13,1.11,2.09,-19.63,1.0,0.82,📈 BUYING,62.91
+Communication Services,XLC,-0.55,-1.13,3.09,-15.52,1.27,0.0,➡️  NEUTRAL,108.03
+Consumer Discretionary,XLY,-0.68,-0.28,2.02,-9.54,0.81,-0.02,➡️  NEUTRAL,119.95
+Financials,XLF,-0.27,-0.74,-1.24,-14.79,-0.98,-0.6,📉 SELLING,56.45
+Technology,XLK,-3.76,-0.64,-2.39,-16.06,-1.92,-2.55,📉 SELLING,160.81
+Regional Banking,KRE,-0.37,-3.82,-7.52,40.32,-5.16,-2.84,🔻 STRONG SELL,66.77
