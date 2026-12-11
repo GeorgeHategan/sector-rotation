@@ -1,0 +1,14 @@
+Sector,Ticker,1D_Change_%,5D_Change_%,20D_Change_%,Volume_Trend_%,RS_vs_SMA20_%,Momentum_Score,Trend,Current_Price
+Communication Services,XLC,-1.63,1.39,1.83,5.53,2.01,-0.03,➡️  NEUTRAL,109.53
+Consumer Staples,XLP,-1.62,-2.93,-1.26,-22.66,-1.72,-1.94,📉 SELLING,89.91
+Real Estate,XLRE,-1.88,-2.23,-2.23,-9.36,-0.87,-2.05,📉 SELLING,43.37
+Biotechnology,IBB,-2.79,-4.06,2.63,-16.96,1.13,-2.08,📉 SELLING,219.05
+Energy,XLE,-1.64,-1.78,-3.95,-14.48,-0.85,-2.14,📉 SELLING,61.79
+Utilities,XLU,-1.92,-3.45,-2.12,-0.9,-1.9,-2.42,📉 SELLING,42.88
+Healthcare,XLV,-2.27,-3.1,-4.36,-14.02,-2.03,-2.94,📉 SELLING,179.64
+Consumer Discretionary,XLY,-2.01,-4.66,-5.06,-5.98,-3.28,-3.42,📉 SELLING,114.36
+Financials,XLF,-2.72,-3.15,-6.08,-4.59,-3.38,-3.52,📉 SELLING,54.67
+Industrials,XLI,-3.63,-4.8,-4.12,5.92,-2.11,-4.08,🔻 STRONG SELL,162.46
+Materials,XLB,-3.92,-5.4,-4.95,15.81,-2.72,-4.57,🔻 STRONG SELL,49.75
+Regional Banking,KRE,-2.15,-4.52,-12.09,37.13,-7.39,-4.85,🔻 STRONG SELL,63.75
+Technology,XLK,-4.15,-4.11,-11.26,-15.92,-4.59,-5.56,📉 SELLING,154.2
