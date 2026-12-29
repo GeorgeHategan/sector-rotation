@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T02:13:34.780199+01:00",
+  "timestamp": "2026-12-29T04:06:48.542251+01:00",
   "sectors": [
     {
       "Sector": "Real Estate",
@@ -7,7 +7,7 @@
       "1D_Change_%": 0.02,
       "5D_Change_%": 2.82,
       "20D_Change_%": 3.41,
-      "Volume_Trend_%": -32.45,
+      "Volume_Trend_%": -32.34,
       "RS_vs_SMA20_%": 2.54,
       "Momentum_Score": 1.54,
       "Trend": "\ud83d\udcc8 BUYING",
@@ -31,7 +31,7 @@
       "1D_Change_%": 0.35,
       "5D_Change_%": 2.89,
       "20D_Change_%": 0.13,
-      "Volume_Trend_%": -22.84,
+      "Volume_Trend_%": -22.8,
       "RS_vs_SMA20_%": 1.93,
       "Momentum_Score": 1.07,
       "Trend": "\ud83d\udcc8 BUYING",
@@ -67,7 +67,7 @@
       "1D_Change_%": 0.31,
       "5D_Change_%": 2.33,
       "20D_Change_%": -2.11,
-      "Volume_Trend_%": -36.47,
+      "Volume_Trend_%": -36.35,
       "RS_vs_SMA20_%": -0.59,
       "Momentum_Score": 0.43,
       "Trend": "\u27a1\ufe0f  NEUTRAL",
@@ -79,7 +79,7 @@
       "1D_Change_%": -0.13,
       "5D_Change_%": -0.74,
       "20D_Change_%": 3.39,
-      "Volume_Trend_%": -36.37,
+      "Volume_Trend_%": -36.31,
       "RS_vs_SMA20_%": 3.37,
       "Momentum_Score": 0.39,
       "Trend": "\u27a1\ufe0f  NEUTRAL",
@@ -91,7 +91,7 @@
       "1D_Change_%": -0.07,
       "5D_Change_%": 1.85,
       "20D_Change_%": -1.06,
-      "Volume_Trend_%": -37.24,
+      "Volume_Trend_%": -37.09,
       "RS_vs_SMA20_%": 0.34,
       "Momentum_Score": 0.31,
       "Trend": "\u27a1\ufe0f  NEUTRAL",
@@ -103,7 +103,7 @@
       "1D_Change_%": -0.21,
       "5D_Change_%": 1.87,
       "20D_Change_%": -1.56,
-      "Volume_Trend_%": -39.8,
+      "Volume_Trend_%": -39.77,
       "RS_vs_SMA20_%": 1.01,
       "Momentum_Score": 0.14,
       "Trend": "\u27a1\ufe0f  NEUTRAL",
@@ -127,7 +127,7 @@
       "1D_Change_%": -0.42,
       "5D_Change_%": 0.83,
       "20D_Change_%": -1.48,
-      "Volume_Trend_%": -34.68,
+      "Volume_Trend_%": -34.59,
       "RS_vs_SMA20_%": 0.79,
       "Momentum_Score": -0.26,
       "Trend": "\u27a1\ufe0f  NEUTRAL",
@@ -139,7 +139,7 @@
       "1D_Change_%": -0.61,
       "5D_Change_%": -0.14,
       "20D_Change_%": 0.09,
-      "Volume_Trend_%": -34.46,
+      "Volume_Trend_%": -34.43,
       "RS_vs_SMA20_%": -0.43,
       "Momentum_Score": -0.33,
       "Trend": "\u27a1\ufe0f  NEUTRAL",
@@ -158,7 +158,7 @@
       "Current_Price": 61.48
     }
   ],
-  "chart_file": "sector_rotation_chart_20261229_011324.png",
-  "heatmap_file": "sector_heatmap_20261229_011324.png",
-  "ai_analysis": "Analysis Generated: December 29, 2026 at 01:13:34 CET\n\n### Market Phase Assessment\n\nBased on the provided sector rotation data, we appear to be in a transitional phase with a slight leaning towards a bullish market environment. Sectors such as Real Estate, Communication Services, and Energy show positive momentum and buying trends, indicating selective strength within the market. However, the weakness in Regional Banking, Biotechnology, and Consumer Discretionary suggests caution, as these areas are not performing well.\n\n### Risk Environment\n\nThe current environment appears to be cautiously Risk-On. The strength in traditionally growth-oriented sectors like Real Estate and Communication Services, alongside Energy, suggests investors are selectively seeking growth opportunities. The overall average market momentum of 0.32 indicates mild optimism. However, the negative performance in sectors like Regional Banking, which is traditionally more sensitive to economic cycles, highlights underlying concerns.\n\n### Sector Rotation Pattern\n\nThe current rotation pattern suggests expectations of moderate economic growth with a focus on sectors that can thrive in a low-interest-rate environment (e.g., Real Estate) and those benefitting from ongoing technological and communication trends. The outperformance of Energy suggests investors are also positioning for potential inflationary pressures or geopolitical concerns affecting energy prices.\n\n### Cyclical vs Defensive Performance\n\n- **Cyclical Sectors**: \n  - Technology (XLK) is neutral but shows positive longer-term momentum with a 20D change of 3.39%.\n  - Financials (XLF) and Consumer Discretionary (XLY) have neutral trends, but their negative 20D changes (-1.56% and -1.48%, respectively) suggest caution.\n  - Industrials (XLI) maintain a buying trend, indicating some confidence in economic recovery.\n\n- **Defensive Sectors**:\n  - Utilities (XLU) and Consumer Staples (XLP) show a buying trend and neutral trend, respectively, with muted performance, implying investors are not significantly risk-off.\n  - Healthcare (XLV) is neutral with a slight negative 20D change, reflecting less defensive positioning.\n\n### Key Insights\n\n1. **Selective Growth Focus**: Investors should consider allocating to sectors like Real Estate and Communication Services, which currently exhibit strong momentum and positive trends.\n\n2. **Cautious on Financials**: Given the underperformance of Regional Banking and general caution in Financials, investors should be selective within this space, perhaps focusing on larger, diversified financial institutions.\n\n3. **Energy as a Hedge**: Continued strength in Energy suggests it could be a strategic allocation for hedging against inflationary pressures or geopolitical risks.\n\n4. **Monitor Defensive Plays**: While defensive sectors are not leading, maintaining some exposure could be prudent in a transitional market phase.\n\n5. **Technical Breakouts**: Watch for technical breakouts in Technology, as it shows potential for momentum shifts given its positive 20D change and RS vs SMA20%.\n\n### Market Outlook\n\n- **Short-term (1-2 weeks)**: Expect continued sector rotation with potential short-term rallies in Real Estate and Communication Services. Watch for any shifts in momentum in Technology as a potential signal for broader risk appetite.\n\n- **Medium-term (1-3 months)**: Anticipate a gradual shift towards a more defined market direction. Continued economic data improvements could bolster cyclical sectors, while persistent uncertainties may keep defensive sectors in play.\n\n### Risk Factors\n\n1. **Interest Rate Changes**: Any unexpected changes in central bank policies concerning interest rates could impact rate-sensitive sectors like Real Estate and Financials.\n\n2. **Geopolitical Tensions**: Escalations could affect Energy prices and broader market sentiment, leading to increased volatility.\n\n3. **Economic Data Surprises**: Both positive and negative surprises in economic indicators could lead to rapid sector rotation and shifts in investor sentiment.\n\nIn summary, the current market environment is characterized by selective optimism with a focus on growth-oriented sectors, balanced by caution due to macroeconomic uncertainties. Traders and investors should be strategic in sector allocation, keeping an eye on technical indicators and macro developments."
+  "chart_file": "sector_rotation_chart_20261229_030638.png",
+  "heatmap_file": "sector_heatmap_20261229_030638.png",
+  "ai_analysis": "Analysis Generated: December 29, 2026 at 03:06:48 CET\n\n### Market Phase Assessment:\nBased on the sector rotation data, the market appears to be in a **transitional phase**. Several sectors are showing buying trends, notably Real Estate, Communication Services, and Energy, which are typically more defensive or late-cyclical. However, the presence of neutral trends in traditionally cyclical sectors like Technology and Consumer Discretionary suggests caution and indicates we might be transitioning from a growth phase to a more defensive or late expansion phase. The presence of a selling trend in Regional Banking further supports a cautious outlook.\n\n### Risk Environment:\nThe current market environment indicates a **Risk-Off** sentiment. The strongest sectors are typically considered more defensive or late-cyclical, such as Real Estate and Communication Services, while cyclical sectors like Consumer Discretionary and Financials are either neutral or weak. The weak performance of Regional Banking and Biotechnology also points to a shift away from higher-risk areas.\n\n### Sector Rotation Pattern:\nThe rotation pattern suggests that investors are seeking safety and stability. The strength in Real Estate and Communication Services, combined with Energy's positive trend, implies that investors are positioning themselves for potentially slower economic growth or heightened volatility. The underperformance in cyclical sectors like Regional Banking and Biotechnology indicates a lack of confidence in aggressive growth or speculative investments.\n\n### Cyclical vs. Defensive:\n- **Cyclical Sectors**: Technology, Financials, Consumer Discretionary, and Industrials are largely neutral, with minor positive changes over the past few weeks. This neutrality indicates uncertainty and a lack of strong conviction in future economic growth.\n- **Defensive Sectors**: Utilities and Consumer Staples are showing modest gains over five days, despite negative or neutral longer-term trends. Healthcare is also neutral, indicating a shift towards stability and low-risk sectors.\n\n### Key Insights:\n1. **Focus on Defensive and Late-Cyclical Sectors**: Given the current market phase, investors might consider increasing allocations to sectors like Real Estate and Communication Services, which have shown resilience.\n2. **Cautious on Cyclicals**: Stay cautious with cyclical sectors such as Technology and Consumer Discretionary until there is clearer upward momentum or a shift in market sentiment.\n3. **Monitor Interest Rates and Inflation**: These factors will be critical, especially for sectors like Real Estate and Financials, which are sensitive to interest rate changes.\n4. **Watch Regional Banking Closely**: With a significant decline in Regional Banking, there could be underlying credit or liquidity issues that might have broader market implications.\n5. **Volume Trends are Critical**: The negative volume trends across sectors suggest potential lack of conviction in current price movements, warranting caution.\n\n### Market Outlook:\n- **Short-term (1-2 weeks)**: Continued caution with potential sideways movement as the market digests recent gains in defensive sectors. Watch for any significant changes in volume or momentum scores as potential indicators of trend shifts.\n- **Medium-term (1-3 months)**: Expect further consolidation in defensive sectors with potential for recovery in selected cyclicals if broader economic data supports. The market may remain range-bound unless there is a catalyst for growth or decline.\n\n### Risk Factors:\n- **Economic Data Releases**: Surprises in inflation, GDP, or employment data could significantly shift sentiment.\n- **Monetary Policy Changes**: Any unexpected moves by central banks could impact interest rate-sensitive sectors.\n- **Geopolitical Tensions**: Heightened geopolitical risks could further boost defensive plays or lead to increased market volatility.\n- **Liquidity Concerns**: Watch for signs of tightening liquidity, particularly in the financial sector, which could exacerbate declines in weak sectors like Regional Banking.\n\nOverall, the current sector rotation indicates a market in transition, with a tilt towards risk aversion and preference for stability. Investors should remain vigilant for shifts in macroeconomic indicators and adjust portfolios accordingly, focusing on sectors with stronger relative momentum and defensive characteristics."
 }
