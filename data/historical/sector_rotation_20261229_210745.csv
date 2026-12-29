@@ -1,0 +1,14 @@
+Sector,Ticker,1D_Change_%,5D_Change_%,20D_Change_%,Volume_Trend_%,RS_vs_SMA20_%,Momentum_Score,Trend,Current_Price
+Real Estate,XLRE,0.02,2.82,3.41,-32.34,2.54,1.54,📈 BUYING,45.18
+Communication Services,XLC,-0.87,1.54,7.08,-11.43,4.71,1.44,📈 BUYING,117.0
+Energy,XLE,0.35,2.89,0.13,-22.8,1.93,1.07,📈 BUYING,62.3
+Industrials,XLI,0.0,1.75,1.62,-36.19,1.86,0.85,📈 BUYING,169.66
+Utilities,XLU,-0.14,1.84,0.16,-42.85,0.81,0.52,📈 BUYING,43.63
+Consumer Staples,XLP,0.31,2.33,-2.11,-36.35,-0.59,0.43,➡️  NEUTRAL,89.29
+Technology,XLK,-0.13,-0.74,3.39,-36.31,3.37,0.39,➡️  NEUTRAL,167.34
+Healthcare,XLV,-0.07,1.85,-1.06,-37.09,0.34,0.31,➡️  NEUTRAL,181.35
+Financials,XLF,-0.21,1.87,-1.56,-39.77,1.01,0.14,➡️  NEUTRAL,55.98
+Materials,XLB,0.28,2.09,-3.8,-35.19,-0.58,0.01,➡️  NEUTRAL,49.87
+Consumer Discretionary,XLY,-0.42,0.83,-1.48,-34.59,0.79,-0.26,➡️  NEUTRAL,118.51
+Biotechnology,IBB,-0.61,-0.14,0.09,-34.43,-0.43,-0.33,➡️  NEUTRAL,220.68
+Regional Banking,KRE,-0.1,1.29,-11.44,-53.52,-3.45,-1.95,📉 SELLING,61.48
